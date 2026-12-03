@@ -1,6 +1,6 @@
 // =========================================================================
 // ⚠️ URL WEB APP GOOGLE APPS SCRIPT ANDA ⚠️
-const API_URL = "https://script.google.com/macros/s/AKfycby6Y90YFPeIoTFYNtuhyr9MJCmKTMIS4SH2nmXK8LBnCCLbHs4J9Ry5po0t2l7pYFl8/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbzqgnoNnZAesrmvh1bx3heyEzuIR7JB92K1nPjhYvl_nHd2wSV1WiMPX5CZ93-_cy0v8A/exec";
 // =========================================================================
 
 // CORE API FETCH DENGAN ERROR HANDLING CANGGIH
